@@ -1,0 +1,6 @@
+# dsh-memory-bundle — local AI memory: mounts one self-contained plugin that
+# provides ctx.memory and registers memory_search / memory_remember /
+# memory_context over a built-in SQLite store.
+- insert:
+    - id: memory
+      name: dsh-memory-bundle

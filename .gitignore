@@ -1,0 +1,4 @@
+mem
+node_modules/
+lib/
+*.tsbuildinfo
